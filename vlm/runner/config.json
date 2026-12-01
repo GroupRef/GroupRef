@@ -1,0 +1,13 @@
+{
+  "provider": "compatible",
+  "model": "gpt-5.5",
+  "transport_path": "client.py",
+  "max_tokens": 6000,
+  "workers": 1,
+  "timeout_seconds": 240,
+  "structured_mode": "json_schema",
+  "max_items_per_request": 4,
+  "max_item_attempts": 3,
+  "transport_attempts": 2,
+  "reasoning_effort": "low"
+}

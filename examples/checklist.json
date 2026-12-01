@@ -1,0 +1,20 @@
+{
+  "Action": [
+    {
+      "person": "@Image 1",
+      "actions": [
+        "Lifts a red cup."
+      ]
+    },
+    {
+      "person": "@Image 2",
+      "actions": [
+        "Waves."
+      ]
+    }
+  ],
+  "IF": [
+    "The scene is a kitchen.",
+    "A blue kettle is on the table."
+  ]
+}

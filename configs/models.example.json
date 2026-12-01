@@ -1,0 +1,15 @@
+{
+  "schema": "evaluation-models-v1",
+  "assets": {
+    "pose": "../weights/yolo11x-pose.pt",
+    "scrfd": "../weights/scrfd_10g_bnkps.onnx",
+    "adaface": "../weights/cvlface_adaface_vit_base_kprpe_webface12m",
+    "dino_garment": "../weights/dinov3-vitl16-pretrain-lvd1689m",
+    "musiq": "../weights/musiq_koniq_ckpt-e95806b9.pth",
+    "aesthetic_clip": "../weights/clip-vit-large-patch14",
+    "aesthetic_mlp": "../weights/aesthetic-model.pth",
+    "sam31": "../weights/sam3.1_multiplex.pt",
+    "dino_body": "../weights/dinov3-vitb16-pretrain-lvd1689m",
+    "shot_detector": "../weights/transnetv2-pytorch-weights.pth"
+  }
+}

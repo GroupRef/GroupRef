@@ -1,0 +1,30 @@
+{
+  "version": "single_direction_independent_endpoint_closure",
+  "unit": "one actual missing frame between two independently recognized body observations",
+  "direction_selection": "Evaluate every direction whose source and opposite endpoint are independently qualified before propagation acceptance. Qualification is either a canonical face with existing unique owner and corrected pure geometry, or pure-body patch recognition using prototypes outside the entire propagation window. Never discard an eligible reverse direction because it fails.",
+  "start_eligibility": "Both endpoints independently qualify by canonical face or window-external local body patches. Actual face quality and geometric ownership are separate. Raw endpoint faces newly recovered from the unassigned cache do not themselves establish identity.",
+  "face_quality": {
+    "minimum_detector_confidence": 0.5,
+    "minimum_face_side_pixels": 12,
+    "minimum_laplacian": 75,
+    "minimum_contrast": 8
+  },
+  "video_quality": {
+    "minimum_prediction_purity": 0.8,
+    "minimum_observation_coverage": 0.3,
+    "minimum_top_two_purity_margin": 0.25,
+    "minimum_body_joints": 3,
+    "pose_confidence": 0.5,
+    "minimum_pose_support": 0.6,
+    "maximum_foreign_head_capture": 0.05,
+    "require_all_sameframe_candidates_have_actual_masks": true
+  },
+  "endpoint_independence": "All patch prototypes must be strictly outside the entire propagation window; canonical face identities must already exist in the base map. Neither propagated masks nor newly bridged owners define endpoint identities. All eligible directions are reported. A direction qualifies only through actual non-conditioning-frame observations; seed-mask agreement is not new evidence.",
+  "patch_quality": {
+    "minimum_positive_prototypes": 2,
+    "minimum_median_inlier_cosine": 0.7,
+    "minimum_legal_competitor_margin": 0.06,
+    "source": "unchanged C1/C2 patch comparison thresholds"
+  },
+  "reverse_policy": "Within the same physical endpoint pair and object/seed lineage, a quality-valid propagated different entity or physical occupancy conflict hard-rejects. An eligible reverse path failing only prediction purity or uniqueness is a retained mixed-mask warning, not positive evidence or successful bidirectional tracking. Other quality failures keep the bridge unresolved. Independently seeded other objects are separate controls, not identity contradictions."
+}

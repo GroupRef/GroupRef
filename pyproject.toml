@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groupref-eval"
+version = "0.1.0"
+description = "Official evaluation toolkit for GroupRefBench"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.scripts]
+groupref-eval = "evaluation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evaluation*", "vlm*"]
+
+[tool.setuptools.package-data]
+vlm = ["*.txt", "runner/*.json", "runner/*.txt"]
+"evaluation.detection.local_ownership_ops" = ["*.json"]

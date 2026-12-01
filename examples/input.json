@@ -1,0 +1,16 @@
+{
+  "schema": "evaluation-input-v1",
+  "samples": [
+    {
+      "model": "example-model",
+      "sample_id": "scene-001",
+      "video": "data/scene-001.mp4",
+      "references": [
+        "data/person-1.png",
+        "data/person-2.png"
+      ],
+      "prompt": "In a kitchen, @Image 1 lifts a red cup. @Image 2 waves. A blue kettle is on the table.",
+      "checklist": "checklist.json"
+    }
+  ]
+}
